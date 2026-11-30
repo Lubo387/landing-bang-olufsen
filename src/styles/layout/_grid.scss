@@ -1,4 +1,29 @@
-.container {
-  width: min(1200px, 90%);
-  margin-inline: auto;
+@use '../abstracts' as *;
+
+.l-grid {
+  display: grid;
+  grid-template-columns: repeat(var(--grid-columns), minmax(0, 1fr));
+  column-gap: var(--grid-gutter);
+}
+
+.l-grid--debug {
+  position: relative;
+
+  --grid-col-width: calc(
+    (100% - (var(--grid-columns) - 1) * var(--grid-gutter)) / var(--grid-columns)
+  );
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: repeating-linear-gradient(
+      to right,
+      rgb(249 137 33 / 12%) 0,
+      rgb(249 137 33 / 12%) var(--grid-col-width),
+      transparent var(--grid-col-width),
+      transparent calc(var(--grid-col-width) + var(--grid-gutter))
+    );
+  }
 }

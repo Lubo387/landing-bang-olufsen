@@ -1,0 +1,42 @@
+@use 'sass:map';
+
+$breakpoints: (
+  'tablet': 744px,
+  'desktop': 1260px,
+);
+$grid: (
+  'mobile': (
+    'columns': 2,
+    'gutter': 20px,
+    'margin': 20px,
+  ),
+  'tablet': (
+    'columns': 6,
+    'gutter': 24px,
+    'margin': 72px,
+  ),
+  'desktop': (
+    'columns': 12,
+    'gutter': 24px,
+    'margin': 120px,
+    'max-width': 1260px,
+  ),
+);
+$color-text-primary: #1b2129;
+$color-text-dark: #292929;
+$color-text-muted: #7e7e83;
+$color-text-label: #9393a3;
+$color-text-inverse: #fff;
+$color-accent: #f98921;
+$color-button-hover: #1b2129;
+$color-button-pressed: #010810;
+$color-surface-page: #fff;
+$color-surface-muted: #f9f9f9;
+$color-surface-about: #fcfaee;
+$color-border-hover: #dbdbdb;
+$color-border-error: #d93025;
+$font-family-base: 'Manrope', sans-serif;
+$font-weight-regular: 400;
+$font-weight-bold: 700;
+$radius-sm: 8px;
+$transition-base: 0.3s ease;

@@ -1,0 +1,46 @@
+footer#contact.contact.l-section
+  .l-container
+    h2.section-title.contact__title Contact us
+    .contact__grid.l-grid
+      form.contact__form(action='#contact', method='get')
+        .field.contact__field
+          label.is-visually-hidden(for='contact-name') Name
+          input#contact-name.field__control(
+            type='text',
+            name='name',
+            placeholder='Name',
+            autocomplete='name',
+            required
+          )
+        .field.contact__field
+          label.is-visually-hidden(for='contact-email') Email
+          input#contact-email.field__control(
+            type='email',
+            name='email',
+            placeholder='Email',
+            autocomplete='email',
+            required
+          )
+        .field.contact__field
+          label.is-visually-hidden(for='contact-message') Message
+          textarea#contact-message.field__control.field__control--textarea(
+            name='message',
+            placeholder='Message',
+            required
+          )
+        button.button.button--primary.contact__submit(type='submit') Send
+      .contacts.contact__info
+        .contacts__group
+          p.contacts__label Phone
+          a.contacts__value(href=phoneHref)= phoneDisplay
+        .contacts__group
+          p.contacts__label Email
+          a.contacts__value(href=emailHref)= emailDisplay
+        .contacts__group
+          p.contacts__label Address
+          address.contacts__value.contacts__address
+            | 400 first ave.
+            br
+            | suite 700
+            br
+            | Minneapolis, MN 55401

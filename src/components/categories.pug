@@ -1,0 +1,11 @@
+section#categories.categories.l-section.l-section--compact
+  .l-container
+    h2.section-title.categories__title
+      | Sound. Vision.
+      br
+      | It’s your pick.
+    .categories__list
+      each category in categories
+        +category-card(category)
+    .categories__actions.l-grid
+      a.button.button--primary.categories__button(href='#contact') View all

@@ -1,5 +1,60 @@
-- const navLinks = [{href: '#favourite', text: 'Мої улюблені солодощі'}, {href: '#tip', text: 'Порада від Yummy'}]
+-
+  const phoneDisplay = '+1 234 5555-55-55';
+  const phoneHref = 'tel:+123455555555';
+  const emailDisplay = 'hello@bang.com';
+  const emailHref = 'mailto:hello@bang.com';
 
-- const cards = [{image: 'card1.png', title: 'Червоний мак', description: 'Пралене з додаванням карамельної крихти, пасти ядер горіхів фундука та мигдалюпокрите шоколадною глазурʼю'}, {image: 'card2.png', title: 'Сливки-ленивки', description: 'Світлі вафельні листи, поєднані молочно-вершковою начинкою та покриті глазур’ю.'}, {image: 'card3.png', title: 'Ліщина', description: 'Праліне з додаванням подрібненої та тертої ліщини та мигдалю, покрите шоколадною глазур’ю.'}]
+  const navLinks = [
+    { label: 'Recommended', href: '#recommended' },
+    { label: 'Categories', href: '#categories' },
+    { label: 'About Us', href: '#about' },
+    { label: 'Contact Us', href: '#contact' },
+  ];
 
-- const sweets = ['Чорний шоколад', 'Зефір', 'Пастила', 'Мармелад', 'Мед', 'Халва', 'Цукати']
+  const products = [
+    {
+      name: 'BEOSOUND A5',
+      description: 'Huge sound anywhere – in the home or outdoors. Beosound A5 is a Wi-Fi and Bluetooth speaker with long-lasting battery and wireless charging built in.',
+      price: '$ 1299.00',
+      image: 'product-1',
+      alt: 'Beosound A5 portable Wi-Fi and Bluetooth speaker in Nordic Weave finish',
+    },
+    {
+      name: 'BEOPLAY HX',
+      description: 'Wireless noise-cancelling headphones. Listen in comfort whether you\'re on a call, working from home or taking a moment for yourself.',
+      price: '$ 499.00',
+      image: 'product-2',
+      alt: 'Beoplay HX wireless active noise-cancelling over-ear headphones in black',
+    },
+    {
+      name: 'BEOSOUND THEATRE',
+      description: 'Four patent-pending acoustic innovations in one sleek soundbar envelop you in sound from every angle. Made to fit any TV, and last for generations.',
+      price: '$ 3199.00',
+      image: 'product-3',
+      alt: 'Beosound Theatre high-end Dolby Atmos soundbar with oak lamellas',
+    },
+  ];
+
+  const categories = [
+    {
+      title: 'Portable speakers',
+      images: [
+        { src: 'category-1', alt: 'Beosound A1 2nd Gen portable Bluetooth speaker' },
+        { src: 'category-2', alt: 'Beosound Explore rugged outdoor Bluetooth speaker' },
+      ],
+    },
+    {
+      title: 'Earphones',
+      images: [
+        { src: 'category-3', alt: 'Beoplay EX wireless earbuds with charging case' },
+        { src: 'category-4', alt: 'Beoplay EQ active noise-cancelling wireless earphones' },
+      ],
+    },
+    {
+      title: 'Smart Home',
+      images: [
+        { src: 'category-5', alt: 'Beosound Emerge compact home Wi-Fi speaker' },
+        { src: 'category-6', alt: 'Beoconnect Core smart home audio hub' },
+      ],
+    },
+  ];

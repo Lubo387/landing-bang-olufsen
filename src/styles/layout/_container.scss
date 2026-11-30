@@ -1,0 +1,9 @@
+@use 'sass:map';
+@use '../abstracts' as *;
+
+.l-container {
+  width: 100%;
+  max-width: map.get($grid, 'desktop', 'max-width');
+  margin-inline: auto;
+  padding-inline: var(--grid-margin);
+}

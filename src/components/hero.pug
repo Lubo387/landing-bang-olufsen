@@ -1,0 +1,28 @@
+section.hero
+  picture.hero__media
+    source(
+      srcset='assets/images/hero-bg-640.avif 640w, assets/images/hero-bg-1280.avif 1280w, assets/images/hero-bg-1920.avif 1920w, assets/images/hero-bg-2880.avif 2880w',
+      sizes='100vw',
+      type='image/avif'
+    )
+    source(
+      srcset='assets/images/hero-bg-640.webp 640w, assets/images/hero-bg-1280.webp 1280w, assets/images/hero-bg-1920.webp 1920w, assets/images/hero-bg-2880.webp 2880w',
+      sizes='100vw',
+      type='image/webp'
+    )
+    img.hero__img(
+      src='assets/images/hero-bg-1920.jpg',
+      srcset='assets/images/hero-bg-640.jpg 640w, assets/images/hero-bg-1280.jpg 1280w, assets/images/hero-bg-1920.jpg 1920w, assets/images/hero-bg-2880.jpg 2880w',
+      sizes='100vw',
+      alt='',
+      width='2880',
+      height='1620',
+      fetchpriority='high',
+      decoding='async'
+    )
+  include header
+  .hero__content.l-container
+    h1.hero__title
+      | Your senses.
+      br
+      | Set free.

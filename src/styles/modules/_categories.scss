@@ -1,0 +1,39 @@
+@use '../abstracts' as *;
+
+.categories__title {
+  margin-bottom: 48px;
+
+  @include mq('tablet') {
+    margin-bottom: 56px;
+  }
+}
+
+.categories__list {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+
+  @include mq('tablet') {
+    gap: 56px;
+  }
+}
+
+.categories__actions {
+  margin-top: 40px;
+
+  @include mq('tablet') {
+    margin-top: 56px;
+  }
+}
+
+.categories__button {
+  grid-column: span 2;
+
+  @include mq('tablet') {
+    grid-column: span 6;
+  }
+
+  @include mq('desktop') {
+    grid-column: span 4;
+  }
+}

@@ -1,0 +1,19 @@
+aside#menu.nav(aria-label='Site navigation')
+  .l-header.l-container
+    a.l-header__logo(href='#top', aria-label='Bang & Olufsen home')
+      img.l-header__logo-img(
+        src='assets/icons/logo.svg',
+        alt='Bang & Olufsen',
+        width='228',
+        height='24'
+      )
+    a.l-header__icon(href='#top', aria-label='Close navigation menu')
+      +icon-close
+  nav.nav__content.l-container(aria-label='Main menu')
+    ul.nav__list
+      each link in navLinks
+        li.nav__item
+          a.nav__link(href=link.href)= link.label
+    .nav__contacts
+      a.nav__phone(href=phoneHref)= phoneDisplay
+      a.nav__cta(href=phoneHref) call to order

@@ -1,0 +1,51 @@
+@use '../abstracts' as *;
+
+.contact {
+  padding-bottom: 64px;
+
+  @include mq('tablet') {
+    padding-bottom: 120px;
+  }
+}
+
+.contact__title {
+  margin-bottom: 48px;
+
+  @include mq('tablet') {
+    margin-bottom: 56px;
+  }
+}
+
+.contact__form {
+  grid-column: span 2;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  @include mq('tablet') {
+    grid-column: span 6;
+  }
+
+  @include mq('desktop') {
+    grid-column: 1 / 7;
+  }
+}
+
+.contact__submit {
+  margin-top: 16px;
+}
+
+.contact__info {
+  grid-column: span 2;
+  margin-top: 48px;
+
+  @include mq('tablet') {
+    grid-column: span 4;
+    margin-top: 80px;
+  }
+
+  @include mq('desktop') {
+    grid-column: 8 / 13;
+    margin-top: 0;
+  }
+}

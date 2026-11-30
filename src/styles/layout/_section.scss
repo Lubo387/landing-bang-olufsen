@@ -1,0 +1,17 @@
+@use '../abstracts' as *;
+
+.l-section {
+  padding-top: 64px;
+
+  @include mq('tablet') {
+    padding-top: 120px;
+  }
+}
+
+.l-section--compact {
+  padding-top: 96px;
+
+  @include mq('tablet') {
+    padding-top: 120px;
+  }
+}

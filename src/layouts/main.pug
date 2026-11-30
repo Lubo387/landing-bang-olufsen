@@ -1,21 +1,23 @@
+include ../data/data
+include ../includes/mixins
+
 doctype html
-html(lang="en")
-    head
-        block meta
-            meta(charset="utf-8")
-            meta(name="viewport" content="width=device-width, initial-scale=1")
-        block title
-            title Vite Pug Template
-        block fonts
-        block main-scripts
-        block styles
-            link(rel="stylesheet" href="/src/styles/main.scss")
-    body
-        block data
-        block header
-            header.page-header header
-        block content
-            main.page-main content
-        block footer
-            footer.page-footer footer
-        block add-scripts
+html(lang='en')
+  head
+    meta(charset='UTF-8')
+    meta(name='viewport', content='width=device-width, initial-scale=1.0')
+    meta(
+      name='description',
+      content='Bang & Olufsen — iconic wireless speakers, noise-cancelling headphones, soundbars, and smart home audio systems.'
+    )
+    title Bang &amp; Olufsen — Your senses. Set free.
+    link(rel='icon', type='image/svg+xml', href='assets/icons/favicon.svg')
+    link(rel='preconnect', href='https://fonts.googleapis.com')
+    link(rel='preconnect', href='https://fonts.gstatic.com', crossorigin='anonymous')
+    link(
+      rel='stylesheet',
+      href='https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap'
+    )
+    link(rel='stylesheet', href='/src/styles/main.scss')
+  body#top
+    block content

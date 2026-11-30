@@ -1,16 +1,33 @@
-*, html, body {
-  font-family: "Montserrat", sans-serif;
+@use '../abstracts' as *;
+
+h1,
+h2,
+h3 {
+  font-weight: $font-weight-bold;
 }
 
-html {
-  scroll-behavior: smooth;
+h1 {
+  font-size: 36px;
+  line-height: 1;
+
+  @include mq('tablet') {
+    font-size: 48px;
+  }
+
+  @include mq('desktop') {
+    font-size: 56px;
+  }
 }
 
-a {
-  cursor: pointer;
-  text-decoration: none;
-}
+h2 {
+  font-size: 32px;
+  line-height: 1;
 
-a:hover {
-  text-decoration: underline;
+  @include mq('tablet') {
+    font-size: 40px;
+  }
+
+  @include mq('desktop') {
+    font-size: 48px;
+  }
 }

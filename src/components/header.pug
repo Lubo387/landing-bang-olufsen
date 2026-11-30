@@ -1,4 +1,14 @@
-header.header
-    .header-inner
-        include logo
-        include navigation
+header.l-header.l-container
+  a.l-header__logo(href='#top', aria-label='Bang & Olufsen home')
+    img.l-header__logo-img(
+      src='assets/icons/logo.svg',
+      alt='Bang & Olufsen',
+      width='228',
+      height='24'
+    )
+  .l-header__actions
+    a.l-header__phone(href=phoneHref, aria-label=`Call ${phoneDisplay}`)
+      span.l-header__phone-number= phoneDisplay
+      +icon-phone
+    a.l-header__icon(href='#menu', aria-label='Open navigation menu')
+      +icon-burger

@@ -1,0 +1,29 @@
+@use '../abstracts' as *;
+
+.recommended__title {
+  margin-bottom: 48px;
+
+  @include mq('tablet') {
+    margin-bottom: 56px;
+  }
+}
+
+.recommended__list {
+  row-gap: 40px;
+
+  @include mq('tablet') {
+    row-gap: 56px;
+  }
+}
+
+.recommended__item {
+  grid-column: span 2;
+
+  @include mq('tablet') {
+    grid-column: span 6;
+  }
+
+  @include mq('desktop') {
+    grid-column: span 4;
+  }
+}

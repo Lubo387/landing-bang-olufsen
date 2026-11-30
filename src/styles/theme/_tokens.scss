@@ -1,0 +1,35 @@
+@use '../abstracts' as *;
+
+:root {
+  --color-text-primary: #{$color-text-primary};
+  --color-text-dark: #{$color-text-dark};
+  --color-text-muted: #{$color-text-muted};
+  --color-text-label: #{$color-text-label};
+  --color-text-inverse: #{$color-text-inverse};
+  --color-accent: #{$color-accent};
+  --color-button-hover: #{$color-button-hover};
+  --color-button-pressed: #{$color-button-pressed};
+  --color-surface-page: #{$color-surface-page};
+  --color-surface-muted: #{$color-surface-muted};
+  --color-surface-about: #{$color-surface-about};
+  --color-border-hover: #{$color-border-hover};
+  --color-border-error: #{$color-border-error};
+  --font-family-base: #{$font-family-base};
+  --radius-sm: #{$radius-sm};
+  --transition-base: #{$transition-base};
+  --grid-columns: 2;
+  --grid-gutter: 20px;
+  --grid-margin: 20px;
+
+  @include mq('tablet') {
+    --grid-columns: 6;
+    --grid-gutter: 24px;
+    --grid-margin: 72px;
+  }
+
+  @include mq('desktop') {
+    --grid-columns: 12;
+    --grid-gutter: 24px;
+    --grid-margin: 120px;
+  }
+}

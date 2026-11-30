@@ -1,0 +1,35 @@
+@use '../abstracts' as *;
+
+.contacts {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.contacts__label {
+  margin-bottom: 8px;
+  font-size: 14px;
+  line-height: 1.4;
+  color: var(--color-text-label);
+}
+
+.contacts__value {
+  display: inline-block;
+  font-size: 16px;
+  line-height: 1.4;
+  color: var(--color-text-primary);
+  border-radius: 4px;
+  transition: color var(--transition-base);
+
+  &:hover {
+    color: var(--color-accent);
+  }
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+}
+
+.contacts__address {
+  font-style: normal;
+}
