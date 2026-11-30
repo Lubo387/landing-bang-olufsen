@@ -4,7 +4,7 @@
 
 - **Варіант:** 1 — Bang & Olufsen
 - **Методологія:** BEM + SMACSS
-- **Макет Figma:** [Лаба 10 — Bang & Olufsen](https://www.figma.com/design/lFqkQVJKwGiAktHg1tHEon/%D0%9B%D0%B0%D0%B1%D0%B0-10?node-id=0-1&p=f&t=gqad3fiEpgSw54qC-0)
+- **Макет Figma:** [Лаба 10 — Bang & Olufsen](https://www.figma.com/design/xIVUXiPZ3hdpEFiIC0qbTL/BOSE-New-Version?node-id=6817-211&p=f&t=Nml5V7dDPHSKZV3A-0)
 - **Демо (GitHub Pages):** https://lubo387.github.io/landing-bang-olufsen/
 
 ## Команди запуску
@@ -88,8 +88,14 @@ src/styles/
 
 ### W3C Markup Validation Service
 
-- _--_
+- Перевірка опублікованої сторінки завершена без помилок і попереджень.
+
+  ![W3C Markup Validation Service — без помилок](public/assets/checks/w3c-validator.png)
 
 ### PageSpeed Insights (Mobile & Desktop)
 
-- _--_
+- Desktop: Performance — `100`, Accessibility — `96`, Best Practices — `100`, SEO — `100`.
+
+  ![PageSpeed Insights — Desktop](public/assets/checks/pagespeed-desktop.png)
+
+- Mobile: скріншот буде додано після перевірки.
