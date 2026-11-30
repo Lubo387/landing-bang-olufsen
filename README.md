@@ -94,8 +94,10 @@ src/styles/
 
 ### PageSpeed Insights (Mobile & Desktop)
 
+- Mobile: Performance — `96`, Accessibility — `96`, Best Practices — `100`, SEO — `100`.
+
+  ![PageSpeed Insights — Mobile](public/assets/checks/pagespeed-mobile.png)
+
 - Desktop: Performance — `100`, Accessibility — `96`, Best Practices — `100`, SEO — `100`.
 
   ![PageSpeed Insights — Desktop](public/assets/checks/pagespeed-desktop.png)
-
-- Mobile: скріншот буде додано після перевірки.
